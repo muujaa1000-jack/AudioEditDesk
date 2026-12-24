@@ -33,6 +33,8 @@ Play the four-second drum clips under “Hear light and strong distortion on a d
 
 These measurements use the largest absolute sample and the RMS of the entire mono WAV. The smaller gap tells you that the peaks stand out less relative to the rest of this loop. Lowering the output alone scales the peak and RMS together, so it cannot undo that change.
 
+[Reproduce the measurements with Python](blog/2026-12-24-drum-crest-factor.md) and see why matching the original and strong clips by peak leaves a 10.19 dB difference in RMS level.
+
 ### 日本語で試す方法
 
 [音声にディストーションをかける](https://audioeditdesk.com/ja/tools/audio-distorter/) の「音の違いを聞く」には、8秒のメロディーが用意されています。元の音声をダウンロードして開き、再生音量を下げてから試してみてください。
