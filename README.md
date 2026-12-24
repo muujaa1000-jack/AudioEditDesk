@@ -21,6 +21,26 @@ Trim a voice memo, soften a loud ending or turn a video soundtrack into an MP3. 
 | Repeat a passage or play it backwards | [Loop Audio](https://audioeditdesk.com/tools/loop-audio/) · [Audio Reverser](https://audioeditdesk.com/tools/audio-reverser/) |
 | Compare perceived delay on wired and Bluetooth headphones | [Audio Latency Test](https://audioeditdesk.com/tools/audio-latency-test/) · Includes response time and device timing. No microphone needed. |
 
+## What changes when you turn up the drive?
+
+Play the four-second drum clips under “Hear light and strong distortion on a drum loop” on the English Audio Distorter page linked above. Start at a low listening volume. Listen to the first instant of each snare hit, then to the sound between hits.
+
+| Drum clip | Drive | Output | Peak-to-RMS ratio |
+| --- | ---: | ---: | ---: |
+| Original | Off | — | 19.0 dB |
+| Light | 2 | −3 dB | 13.4 dB |
+| Strong | 6 | −7 dB | 8.8 dB |
+
+These measurements use the largest absolute sample and the RMS of the entire mono WAV. The smaller gap tells you that the peaks stand out less relative to the rest of this loop. Lowering the output alone scales the peak and RMS together, so it cannot undo that change.
+
+### 日本語で試す方法
+
+[音声にディストーションをかける](https://audioeditdesk.com/ja/tools/audio-distorter/) の「音の違いを聞く」には、8秒のメロディーが用意されています。元の音声をダウンロードして開き、再生音量を下げてから試してみてください。
+
+1. 出力を −6 dB に固定し、ドライブを 2 から 6 に変えます。強い音の立ち上がりに注目します。
+2. ドライブは 6 のまま、元の音声と同じくらいの音量に聞こえるよう出力を調整します。
+3. 「元の音声」と「効果を試聴」を切り替えます。音量をそろえても、どの音にざらつきが残るでしょうか。
+
 ## Formats and local processing
 
 The editor reads your selected file into browser memory and runs the audio processing on your device. The browser downloads the processing engine when needed. Your audio is never uploaded for editing or conversion. See the [privacy policy](https://audioeditdesk.com/privacy/) for details about website analytics.
